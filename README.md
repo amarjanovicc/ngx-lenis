@@ -2,11 +2,13 @@
 
 Angular adapter for [Lenis](https://github.com/darkroomengineering/lenis) — SSR-safe init, `prefers-reduced-motion` fallback to native scroll, optional GSAP ticker / ScrollTrigger sync, router reset, and signals for scroll progress.
 
-This is a **local draft**. It is not published to npm and has no GitHub repository yet. Official Lenis already ships `lenis/react`, `lenis/vue`, and `lenis/framer`, but not an Angular adapter. Before a public release, consider offering this as `lenis/angular` to [darkroomengineering/lenis](https://github.com/darkroomengineering/lenis).
+This is a **draft** and is not published to npm yet, so for now you build it from this repository (see the commands at the end). Official Lenis already ships `lenis/react`, `lenis/vue`, and `lenis/framer`, but not an Angular adapter. Before a public release, consider offering this as `lenis/angular` to [darkroomengineering/lenis](https://github.com/darkroomengineering/lenis).
 
 Peer dependencies: Angular 20+, `lenis`. Optional: `gsap` (only if you set `syncGsap: true`).
 
 ## Install
+
+Once it is on npm:
 
 ```bash
 npm i ngx-lenis lenis
@@ -118,7 +120,7 @@ npm start         # demo app at http://localhost:4200
 npm run build:demo
 ```
 
-Nothing in this draft is set up to publish or push.
+Nothing in this draft is set up to publish to npm.
 
 ## License
 
